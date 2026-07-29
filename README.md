@@ -9,9 +9,11 @@ At the moment, I’m more motivated than ever to gain professional experience an
 
 | Course | Project |
 |--------|---------|
-| Programação Avançada| [Project Link](https://github.com/yourproject) |
-| Programação Distribuida | [Project Link](https://github.com/yourproject) |
-| Gestão Projeto de Software | [Project Link](https://github.com/yourproject) |
-| Sistemas Operativos | [Project Link](https://github.com/yourproject) |
-| Programação Web | [Project Link](https://github.com/yourproject) |
-| Aplicações Móveis | [Project Link](https://github.com/mAd-5864/safetysec-kotlin) |
+| Distributed Programing | [Project Link](https://github.com/kzyxw/distributed-quiz-engine) |
+| Mobile Architectures | [Project Link](https://github.com/kzyxw/SafetYSec) |
+| Software Project Management | [Project Link](https://gitlab.com/belos-e-a-monstra/gps2526_g25) |
+| Web Programing | [Project Link](https://github.com/kzyxw/MyColl-ECommerce) |
+| Advanced Programing| [Project Link](https://github.com/kzyxw/PAChess) |
+| Object Oriented Programing | [Project Link](https://github.com/kzyxw/Home-Automation-Simulator) |
+| Operative systems | [Project Link](https://github.com/kzyxw/c-pubsub) |
+| Operative systems 2 | [Project Link](https://github.com/kzyxw/TrafficAlertSystem) |
